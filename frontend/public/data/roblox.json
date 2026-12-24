@@ -1,0 +1,28 @@
+{
+  "rap": 38377,
+  "value": 38937,
+  "limiteds": [
+    {
+      "id": 2225761296,
+      "name": "Radioactive Beast Mode",
+      "rap": 37440,
+      "value": 38000,
+      "qty": 1
+    },
+    {
+      "id": 4773569689,
+      "name": "Epic Egg",
+      "rap": 329,
+      "value": 329,
+      "qty": 1
+    },
+    {
+      "id": 2528066922,
+      "name": "Catrin Dia de Muertos Mask",
+      "rap": 304,
+      "value": 304,
+      "qty": 2
+    }
+  ],
+  "fetchedAt": 1798101844
+}
