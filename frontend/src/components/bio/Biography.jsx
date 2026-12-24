@@ -8,7 +8,7 @@ const ICONS = [Guitar, Droplets, Gamepad2, CarFront];
 export const Biography = () => (
   <div data-testid="biography-content">
     <p className="max-w-2xl text-base leading-relaxed text-zinc-300 sm:text-lg">
-      {PROFILE.name}, {PROFILE.age}. Off the clock, it comes down to four things.
+      {PROFILE.name}, {PROFILE.age}. I find interest in these subjects.
     </p>
     <div data-testid="biography-grid-pillars" className="mt-6 grid grid-cols-2 gap-3 lg:grid-cols-4">
       {BIOGRAPHY.map((b, i) => {
